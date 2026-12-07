@@ -431,6 +431,19 @@ export const projectArchive = [
   },
 ];
 
+export const openPaperLabUrl = "https://yashkhairnar.github.io/open-paper-lab/";
+
+export const researchNotes = [
+  {
+    title: "Attention Is All You Need",
+    href: `${openPaperLabUrl}notes/attention-is-all-you-need/`,
+  },
+  {
+    title: "Rotary Position Embedding (RoPE)",
+    href: `${openPaperLabUrl}notes/rope/`,
+  },
+];
+
 export const notes = [
   {
     title: "Transformers: The Idea That Changed AI Forever",
@@ -469,7 +482,7 @@ export const experience = [
     dates: 'August 2026 - Present',
     logo: '/brands/sjsu.svg',
     points: [
-      'Working on a JEPA-inspired, action-conditioned learner world model that predicts student knowledge-state transitions from programming trajectories and supports adaptive instructional planning.'
+      "Working on an agentic platform for programming education that uses students’ coding activity to tailor guidance and plan what to teach next.",
     ],
   },
   {

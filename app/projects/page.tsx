@@ -20,13 +20,13 @@ export default function Projects() {
 
       <section className="intro">
         <h1>Projects</h1>
-        <p className="muted">Research builds, products, hackathon projects, and earlier experiments.</p>
+        <p>Research builds, products, hackathon projects, and earlier experiments.</p>
       </section>
 
       <section>
         <ul className="entries">
           {all.map((project) => (
-            <li key={project.slug} className="entry static">
+            <li key={project.slug} className="entry">
               <div className="entry-head">
                 <h3>
                   {project.internal ? <Link href={`/work/${project.slug}`}>{project.title}</Link> : project.title}
